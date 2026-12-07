@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 ## Stack
 |  |
 | ------- |
