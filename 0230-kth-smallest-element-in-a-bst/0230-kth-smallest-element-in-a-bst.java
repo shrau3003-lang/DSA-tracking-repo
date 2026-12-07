@@ -4,7 +4,7 @@ class Solution {
        ArrayList<Integer> list = new ArrayList<>();
        int cnt=0;
        int ans=0;
-       
+
    public int kthSmallest(TreeNode root, int k) {
 
         display(root, k);
@@ -25,6 +25,7 @@ class Solution {
     if(cnt==k)
     {
       ans = root.val;
+      return;
     }
     display(root.right,k);
 }
