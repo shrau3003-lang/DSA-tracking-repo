@@ -1,4 +1,38 @@
+
+
 class Solution {
+       ArrayList<Integer> list = new ArrayList<>();
+       int cnt=0;
+       int ans=0;
+       
+   public int kthSmallest(TreeNode root, int k) {
+
+        display(root, k);
+        return list.get(k-1);
+   }
+
+   public void display(TreeNode root, int k)
+{
+    if (root==null)
+    {
+        return;
+      
+    }
+    
+    display(root.left,k);
+    list.add(root.val);
+    cnt++;
+    if(cnt==k)
+    {
+      ans = root.val;
+    }
+    display(root.right,k);
+}
+}
+
+
+
+/*class Solution {
      ArrayList<Integer> list = new ArrayList<>();
     public int kthSmallest(TreeNode root, int k) {
  
@@ -18,7 +52,7 @@ public void display(TreeNode root)
     display(root.right);
 }
 
-}
+}*/
         /*
         Stack<TreeNode> stack = new Stack<>();
         TreeNode ptr = root;
