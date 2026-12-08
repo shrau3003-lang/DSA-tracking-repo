@@ -8,7 +8,7 @@
  * }
  */
 
-class Solution {
+/*class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
         if (root==null)
         {
@@ -24,5 +24,31 @@ class Solution {
            return lowestCommonAncestor(root.left, p, q);
         }
         return root;
+    }
+}*/
+
+
+class Solution {
+    public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
+
+        while(root != null)
+        {
+            int curr = root.val;
+
+            if(curr < p.val && curr < q.val)
+            {
+                root = root.right;
+            }
+            else if(curr > p.val && curr > q.val)
+            {
+                root = root.left;
+            }
+            else
+            {
+                return root;
+            }
+        }
+
+        return null;
     }
 }
