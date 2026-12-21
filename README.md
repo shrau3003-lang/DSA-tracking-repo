@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0070-climbing-stairs) |
+| [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 ## Memoization
 |  |
 | ------- |
@@ -191,4 +192,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1572-matrix-diagonal-sum) |
+## Enumeration
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
+## Number Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
