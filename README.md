@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [1019-next-greater-node-in-linked-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1019-next-greater-node-in-linked-list) |
 | [1051-height-checker](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 ## Memoization
 |  |
@@ -195,10 +197,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 ## Prime Factorization
 |  |
@@ -207,5 +211,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
