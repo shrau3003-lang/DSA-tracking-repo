@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
+| [0643-maximum-average-subarray-i](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
 | [1019-next-greater-node-in-linked-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1019-next-greater-node-in-linked-list) |
 | [1051-height-checker](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -241,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2427-number-of-common-factors) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
