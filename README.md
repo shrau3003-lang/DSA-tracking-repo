@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1572-matrix-diagonal-sum](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1572-matrix-diagonal-sum) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3115-maximum-prime-difference](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3115-maximum-prime-difference) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 ## Stack
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2427-number-of-common-factors) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3115-maximum-prime-difference](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3115-maximum-prime-difference) |
 ## Memoization
 |  |
 | ------- |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1492-the-kth-factor-of-n](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2427-number-of-common-factors) |
+| [3115-maximum-prime-difference](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3115-maximum-prime-difference) |
 ## Prime Factorization
 |  |
 | ------- |
@@ -225,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
+| [3115-maximum-prime-difference](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3115-maximum-prime-difference) |
 ## Prime Number Sieve
 |  |
 | ------- |
