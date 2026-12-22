@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
+| [1492-the-kth-factor-of-n](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2427-number-of-common-factors) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -206,11 +207,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
+| [1492-the-kth-factor-of-n](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2427-number-of-common-factors) |
 ## Prime Factorization
 |  |
 | ------- |
+| [1492-the-kth-factor-of-n](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
 ## Sieve Theory
 |  |
