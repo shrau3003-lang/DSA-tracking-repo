@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0138-copy-list-with-random-pointer](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0138-copy-list-with-random-pointer) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0257-binary-tree-paths](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0257-binary-tree-paths) |
 ## Backtracking
 |  |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
