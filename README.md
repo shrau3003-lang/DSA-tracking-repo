@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [0643-maximum-average-subarray-i](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1004-max-consecutive-ones-iii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1019-next-greater-node-in-linked-list) |
 | [1051-height-checker](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1051-height-checker) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0138-copy-list-with-random-pointer](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0138-copy-list-with-random-pointer) |
+| [0904-fruit-into-baskets](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0904-fruit-into-baskets) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
