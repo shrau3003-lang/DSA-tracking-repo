@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0025-reverse-nodes-in-k-group) |
+| [0224-basic-calculator](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0224-basic-calculator) |
 | [2487-remove-nodes-from-linked-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2487-remove-nodes-from-linked-list) |
 ## Array
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0144-binary-tree-preorder-traversal) |
+| [0224-basic-calculator](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0232-implement-queue-using-stacks) |
 | [1019-next-greater-node-in-linked-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1019-next-greater-node-in-linked-list) |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0076-minimum-window-substring) |
+| [0224-basic-calculator](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0224-basic-calculator) |
 | [0257-binary-tree-paths](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0257-binary-tree-paths) |
 | [0424-longest-repeating-character-replacement](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0424-longest-repeating-character-replacement) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -191,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
+| [0224-basic-calculator](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0224-basic-calculator) |
 | [0507-perfect-number](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0507-perfect-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1248-count-number-of-nice-subarrays) |
 | [1492-the-kth-factor-of-n](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1492-the-kth-factor-of-n) |
