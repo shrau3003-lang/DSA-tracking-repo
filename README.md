@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0148-sort-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0556-next-greater-element-iii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0556-next-greater-element-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Recursion
 |  |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0224-basic-calculator) |
 | [0257-binary-tree-paths](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0257-binary-tree-paths) |
 | [0424-longest-repeating-character-replacement](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0424-longest-repeating-character-replacement) |
+| [0556-next-greater-element-iii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0556-next-greater-element-iii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Backtracking
 |  |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0224-basic-calculator) |
 | [0507-perfect-number](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0507-perfect-number) |
+| [0556-next-greater-element-iii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0556-next-greater-element-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1248-count-number-of-nice-subarrays) |
 | [1492-the-kth-factor-of-n](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1952-three-divisors) |
