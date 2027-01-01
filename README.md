@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0148-sort-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0148-sort-list) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0204-count-primes) |
 | [0503-next-greater-element-ii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0503-next-greater-element-ii) |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0224-basic-calculator) |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0503-next-greater-element-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/2487-remove-nodes-from-linked-list) |
@@ -179,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shrau3003-lang/DSA-tracking-repo/tree/master/0124-binary-tree-maximum-path-sum) |
 ## String
